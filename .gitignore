@@ -1,0 +1,35 @@
+# Ignore environment files with secrets
+.env
+.env.*
+!.env.example
+!env.example
+
+# Ignore local configuration
+config/local.json
+config/secrets.json
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore backups
+*.tar.gz
+backups/
+
+# Ignore node modules
+node_modules/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignore SSH keys
+*.pem
+*.key
+id_rsa*
