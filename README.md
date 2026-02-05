@@ -90,7 +90,7 @@ Contributions welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
 ## Security
 
-If you discover a security vulnerability, please email security@example.com instead of opening a public issue.
+If you discover a security vulnerability, please email rhahn@abigail.app instead of opening a public issue.
 
 ## Disclaimer
 
